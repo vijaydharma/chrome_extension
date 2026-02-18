@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    min-width: 400px;
+}
+
+input {
+    padding-left: 10px; /* can use "padding: 10px" for top, bottom, left and right */
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    width: 100%; /* 100%  + 10px + 10 px */
+    box-sizing: border-box;
+    border: 1px solid #5f9341;
+    margin-bottom: 4px; /* will give space between input and button */
+}
+
+button {
+    padding-top: 10px; /* can use "padding: 10px 20px" for top, bottom, left and right */
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background:#5f9341;
+    color: white; /* Changed font color from green so text is visible */
+    border: 1px solid #5f9341;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#delete-btn{
+    background-color: white;
+    color: #5f9341; /* font color */
+    font-weight: bold;
+}
+
+ul {
+    margin-top: 20px;
+    list-style-type: none;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+li {
+    margin-top: 5px;
+    font-size: larger;
+}
+
+a {
+    color: green;
+}
+
